@@ -29,18 +29,33 @@ My goal is to strengthen my Python fundamentals, revise Machine Learning and Dee
 python-to-genai-journey/
 │
 ├── Python Core/
-│   ├── README.md
 │   ├── 01-variables-and-data-types.md
 │   ├── 02-operators.md
 │   ├── 03-collections.md
 │   ├── 04-conditions.md
-│   └── 05-loops.md
+│   ├── 05-loops.md
+│   └── 06-10-short-python-programs.ipynb
+├── Python Functions + OOP/
+│   ├── 01-functions.md
+│   ├── 02-lambda-functions.md
+│   ├── 03-map-filter.md
+│   ├── 04-classes-and-objects.md
+│   ├── 05-inheritance.md
+│   ├── 06-exceptions.md
+│   ├── 07-files.md
+│   ├── 08-modules.md
+│   ├── 09-virtual-environments.md
+│   └── 10-cli-expense-tracker.ipynb
 └── README.md
 ```
 
 ## 🐍 Python Core Notes
 
-Start with the [Python Core notes](Python%20Core/README.md). They cover variables and data types, operators, collections, conditions, and loops, with basic Python examples.
+Core topics: [variables and data types](Python%20Core/01-variables-and-data-types.md), [operators](Python%20Core/02-operators.md), [collections](Python%20Core/03-collections.md), [conditions](Python%20Core/04-conditions.md), and [loops](Python%20Core/05-loops.md). Practice with [10 short Python programs](Python%20Core/06-10-short-python-programs.ipynb).
+
+## 🧩 Python Functions and OOP
+
+Continue with [functions](Python%20Functions%20+%20OOP/01-functions.md), [lambda functions](Python%20Functions%20+%20OOP/02-lambda-functions.md), [map and filter](Python%20Functions%20+%20OOP/03-map-filter.md), [classes and objects](Python%20Functions%20+%20OOP/04-classes-and-objects.md), [inheritance](Python%20Functions%20+%20OOP/05-inheritance.md), [exceptions](Python%20Functions%20+%20OOP/06-exceptions.md), [files](Python%20Functions%20+%20OOP/07-files.md), [modules](Python%20Functions%20+%20OOP/08-modules.md), and [virtual environments](Python%20Functions%20+%20OOP/09-virtual-environments.md). Build on those topics with the [CLI expense tracker notebook](Python%20Functions%20+%20OOP/10-cli-expense-tracker.ipynb), which combines functions, classes, exceptions, and CSV file storage.
 
 ## 💻 Learning Method
 
