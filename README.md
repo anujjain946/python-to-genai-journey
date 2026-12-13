@@ -28,23 +28,19 @@ My goal is to strengthen my Python fundamentals, revise Machine Learning and Dee
 ```text
 python-to-genai-journey/
 │
-├── 01_Python_Basics/
-├── 02_Advanced_Python/
-├── 03_NumPy_Pandas/
-├── 04_Data_Visualization/
-├── 05_Machine_Learning/
-├── 06_Deep_Learning/
-├── 07_NLP/
-├── 08_Generative_AI/
-├── 09_LLM/
-├── 10_Prompt_Engineering/
-├── 11_LangChain/
-├── 12_RAG/
-├── 13_AI_Agents/
-├── 14_GenAI_Projects/
-│
+├── Python Core/
+│   ├── README.md
+│   ├── 01-variables-and-data-types.md
+│   ├── 02-operators.md
+│   ├── 03-collections.md
+│   ├── 04-conditions.md
+│   └── 05-loops.md
 └── README.md
 ```
+
+## 🐍 Python Core Notes
+
+Start with the [Python Core notes](Python%20Core/README.md). They cover variables and data types, operators, collections, conditions, and loops, with basic Python examples.
 
 ## 💻 Learning Method
 
