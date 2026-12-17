@@ -46,6 +46,13 @@ python-to-genai-journey/
 │   ├── 08-modules.md
 │   ├── 09-virtual-environments.md
 │   └── 10-cli-expense-tracker.ipynb
+├── 03 NumPy + Pandas/
+│   ├── 01-numpy-arrays-and-shape.md
+│   ├── 02-numpy-indexing-and-slicing.md
+│   ├── 03-numpy-reshape-and-broadcasting.md
+│   ├── 04-pandas-series-and-dataframes.md
+│   ├── 05-pandas-filtering-and-groupby.md
+│   └── 06-pandas-merge-and-missing-values.md
 └── README.md
 ```
 
@@ -56,6 +63,10 @@ Core topics: [variables and data types](Python%20Core/01-variables-and-data-type
 ## 🧩 Python Functions and OOP
 
 Continue with [functions](Python%20Functions%20+%20OOP/01-functions.md), [lambda functions](Python%20Functions%20+%20OOP/02-lambda-functions.md), [map and filter](Python%20Functions%20+%20OOP/03-map-filter.md), [classes and objects](Python%20Functions%20+%20OOP/04-classes-and-objects.md), [inheritance](Python%20Functions%20+%20OOP/05-inheritance.md), [exceptions](Python%20Functions%20+%20OOP/06-exceptions.md), [files](Python%20Functions%20+%20OOP/07-files.md), [modules](Python%20Functions%20+%20OOP/08-modules.md), and [virtual environments](Python%20Functions%20+%20OOP/09-virtual-environments.md). Build on those topics with the [CLI expense tracker notebook](Python%20Functions%20+%20OOP/10-cli-expense-tracker.ipynb), which combines functions, classes, exceptions, and CSV file storage.
+
+## 🔢 NumPy + Pandas
+
+Learn NumPy and Pandas topic by topic: [arrays and shape](03%20NumPy%20+%20Pandas/01-numpy-arrays-and-shape.md), [indexing and slicing](03%20NumPy%20+%20Pandas/02-numpy-indexing-and-slicing.md), [reshape and broadcasting](03%20NumPy%20+%20Pandas/03-numpy-reshape-and-broadcasting.md), [Series and DataFrames](03%20NumPy%20+%20Pandas/04-pandas-series-and-dataframes.md), [filtering and groupby](03%20NumPy%20+%20Pandas/05-pandas-filtering-and-groupby.md), and [merge and missing values](03%20NumPy%20+%20Pandas/06-pandas-merge-and-missing-values.md).
 
 ## 💻 Learning Method
 
