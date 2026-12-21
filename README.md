@@ -10,7 +10,7 @@ My goal is to strengthen my Python fundamentals, revise Machine Learning and Dee
 |---|---|---|
 | 01 | Python Basics | 🔄 In Progress |
 | 02 | Advanced Python | ⬜ Pending |
-| 03 | NumPy & Pandas | ⬜ Pending |
+| 03 | [NumPy & Pandas examples](03%20NumPy%20+%20Pandas/07-numpy-pandas-examples.ipynb) | 🔄 In Progress |
 | 04 | Data Visualization | ⬜ Pending |
 | 05 | Machine Learning | ⬜ Pending |
 | 06 | Deep Learning | ⬜ Pending |
@@ -52,7 +52,8 @@ python-to-genai-journey/
 │   ├── 03-numpy-reshape-and-broadcasting.md
 │   ├── 04-pandas-series-and-dataframes.md
 │   ├── 05-pandas-filtering-and-groupby.md
-│   └── 06-pandas-merge-and-missing-values.md
+│   ├── 06-pandas-merge-and-missing-values.md
+│   └── 07-numpy-pandas-examples.ipynb
 └── README.md
 ```
 
