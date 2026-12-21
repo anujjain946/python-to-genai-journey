@@ -8,10 +8,10 @@ My goal is to strengthen my Python fundamentals, revise Machine Learning and Dee
 
 | Phase | Topics | Status |
 |---|---|---|
-| 01 | Python Basics | 🔄 In Progress |
-| 02 | Advanced Python | ⬜ Pending |
-| 03 | [NumPy & Pandas examples](03%20NumPy%20+%20Pandas/07-numpy-pandas-examples.ipynb) | 🔄 In Progress |
-| 04 | Data Visualization | ⬜ Pending |
+| 01 | Python Basics | ✅ Done |
+| 02 | Advanced Python | ✅ Done |
+| 03 | [NumPy & Pandas examples](03%20NumPy%20+%20Pandas/07-numpy-pandas-examples.ipynb) | ✅ Done |
+| 04 | [EDA + Statistics](o4%20EDA%20+%20Statistics/07-eda-workflow-basic-to-advanced.ipynb) and visualization | 🔄 In Progress |
 | 05 | Machine Learning | ⬜ Pending |
 | 06 | Deep Learning | ⬜ Pending |
 | 07 | NLP | ⬜ Pending |
@@ -54,6 +54,15 @@ python-to-genai-journey/
 │   ├── 05-pandas-filtering-and-groupby.md
 │   ├── 06-pandas-merge-and-missing-values.md
 │   └── 07-numpy-pandas-examples.ipynb
+├── o4 EDA + Statistics/
+│   ├── 01-descriptive-statistics.ipynb
+│   ├── 02-probability.ipynb
+│   ├── 03-correlation-and-relationships.ipynb
+│   ├── 04-outliers-and-robust-methods.ipynb
+│   ├── 05-matplotlib-from-basic-to-advanced.ipynb
+│   ├── 06-seaborn-visualization.ipynb
+│   ├── 07-eda-workflow-basic-to-advanced.ipynb
+│   └── 08-eda-statistics-integrated-practice.ipynb
 └── README.md
 ```
 
@@ -68,6 +77,10 @@ Continue with [functions](Python%20Functions%20+%20OOP/01-functions.md), [lambda
 ## 🔢 NumPy + Pandas
 
 Learn NumPy and Pandas topic by topic: [arrays and shape](03%20NumPy%20+%20Pandas/01-numpy-arrays-and-shape.md), [indexing and slicing](03%20NumPy%20+%20Pandas/02-numpy-indexing-and-slicing.md), [reshape and broadcasting](03%20NumPy%20+%20Pandas/03-numpy-reshape-and-broadcasting.md), [Series and DataFrames](03%20NumPy%20+%20Pandas/04-pandas-series-and-dataframes.md), [filtering and groupby](03%20NumPy%20+%20Pandas/05-pandas-filtering-and-groupby.md), and [merge and missing values](03%20NumPy%20+%20Pandas/06-pandas-merge-and-missing-values.md).
+
+## 📊 EDA + Statistics
+
+Study each topic in its own notebook: [descriptive statistics](o4%20EDA%20+%20Statistics/01-descriptive-statistics.ipynb), [probability](o4%20EDA%20+%20Statistics/02-probability.ipynb), [correlation and relationships](o4%20EDA%20+%20Statistics/03-correlation-and-relationships.ipynb), [outliers and robust methods](o4%20EDA%20+%20Statistics/04-outliers-and-robust-methods.ipynb), [Matplotlib](o4%20EDA%20+%20Statistics/05-matplotlib-from-basic-to-advanced.ipynb), and [Seaborn](o4%20EDA%20+%20Statistics/06-seaborn-visualization.ipynb). Then follow the [complete EDA workflow](o4%20EDA%20+%20Statistics/07-eda-workflow-basic-to-advanced.ipynb) and apply the ideas in the [integrated practice notebook](o4%20EDA%20+%20Statistics/08-eda-statistics-integrated-practice.ipynb).
 
 ## 💻 Learning Method
 
